@@ -1,0 +1,29 @@
+{
+  "manifest_version": "1.0",
+  "app": "adlyar-iran",
+  "title": "فهرست مرکزی داده‌های عدل‌یار ایران",
+  "updated_at": "2026-12-20",
+  "data": {
+    "mehriyeh": {
+      "title": "شاخص سالانه مهریه",
+      "path": "indices/mehriyeh.json",
+      "version": "1.0",
+      "format": "json",
+      "unit": "index"
+    },
+    "delay": {
+      "title": "شاخص ماهانه و متوسط سالانه خسارت تأخیر تأدیه",
+      "path": "indices/delay.json",
+      "version": "1.0",
+      "format": "json",
+      "unit": "index"
+    },
+    "diyeh": {
+      "title": "مبلغ سالیانه دیه کامل",
+      "path": "indices/diyeh.json",
+      "version": "1.0",
+      "format": "json",
+      "unit": "toman"
+    }
+  }
+}
